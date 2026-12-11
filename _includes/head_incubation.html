@@ -1,4 +1,4 @@
-{% assign css_base = site.incubation_css_base | default: "https://www-dev.w3.org/assets/website-2021-dev/pr-200/styles" %}
+{% assign css_base = site.incubation_css_base | default: "https://www-dev.w3.org/assets/website-2021-dev/pr-204/styles" %}
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,7 +7,7 @@
     <link rel="icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-32.png"/>
     <link rel="apple-touch-icon" type="image/png" href="https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-180.png"/>
 
-    <link rel="stylesheet" href="{{ css_base }}/incubation-core.css" media="screen"/>
+    <link rel="stylesheet" href="{{ css_base }}/core.css" media="screen"/>
 
     <!--
     CSS Mustard Cut
@@ -16,7 +16,7 @@
     FF 47+
     -->
     <link rel="stylesheet" id="advanced-stylesheet"
-          href="{{ css_base }}/incubation-advanced.css" media="
+          href="{{ css_base }}/advanced.css" media="
                 only print,
                 only all and (pointer: fine), only all and (pointer: coarse), only all and (pointer: none),
                 only all and (min--moz-device-pixel-ratio:0) and (display-mode:browser), (min--moz-device-pixel-ratio:0) and (display-mode:fullscreen)
@@ -28,6 +28,8 @@
     <link rel="stylesheet" href="{{ stylesheet }}"/>
     {% endfor %}
     {% endif %}
+    
+    <link rel="stylesheet" href="{{ css_base }}/theme-incubation.css" media="screen"/>
 
     <script src="https://www.w3.org/assets/website-2021/js/libraries/fontfaceobserver.js"></script>
 
